@@ -1,0 +1,15 @@
+{
+    "name":  "@local/better-xcloud-legacy",
+    "appName":  "Better xCloud Legacy",
+    "version":  "0.1.2",
+    "description":  "Better xCloud for Tizen TV",
+    "packageType":  "mods",
+    "websiteURL":  "https://www.xbox.com/en-US/play",
+    "main":  "dist/better-xcloud-compatible.js",
+    "author":  "redphx",
+    "evaluateScriptOnDocumentStart":  true,
+    "repository":  {
+                       "url":  "https://github.com/redphx/better-xcloud-tizen"
+                   },
+    "license":  "MIT"
+}
